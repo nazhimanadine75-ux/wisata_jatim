@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - Wisata Jawa Timur</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/Logo-1.webp" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Travely
+  * Template URL: https://bootstrapmade.com/travely-bootstrap-travel-template/
+  * Updated: Mar 05 2026 with Bootstrap v5.3.8
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Logo diubah menjadi assets/img/Logo-1.webp -->
+        <img src="assets/img/Logo-1.webp" alt="Wisata Jatim" style="max-height: 40px; width: auto;">
+        <!-- Teks sitename disembunyikan agar tampilan bersih -->
+        <h1 class="sitename" style="display: none;">Wisata Jatim</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Beranda</a></li>
+          <li><a href="about.html">Tentang Kami</a></li>
+          <li><a href="gallery.html">Galeri</a></li>
+          <li><a href="Destination.html">paket destinasi</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="contact.html">Hubungi Kami</a>
+
+    </div>
+</header>
+
+  <main class="main">
+
+    <!-- Travel Hero Section -->
+    <section id="travel-hero" class="travel-hero section dark-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center text-center">
+          <div class="col-lg-8">
+            <div class="hero-content" data-aos="zoom-in" data-aos-delay="200">
+              <span class="badge-tag"><i class="bi bi-compass"></i> Petualangan Anda Menanti</span>
+              <h1>Jelajahi Pesona<br>Jawa Timur</h1>
+              <p>Temukan keindahan alam, budaya, dan kuliner terbaik di provinsi Jawa Timur.</p>
+              <div class="d-flex justify-content-center gap-3 mt-4">
+                <a href="gallery.html" class="btn-explore"><i class="bi bi-arrow-right-circle me-2"></i>Mulai Perjalanan Anda</a>
+                <a href="Destination.html" class="btn-browse">Jelajahi Paket Wisata</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row justify-content-center mt-5">
+  <div class="col-xl-10 col-lg-12">
+    <div class="search-bar" data-aos="fade-up" data-aos-delay="300">
+      <form id="searchForm" action="" method="post" onsubmit="return redirectToGoogleMaps();">
+        <div class="row g-2 align-items-end">
+          <div class="col-lg col-md-6">
+            <label for="destination">Destinasi</label>
+            <div class="input-icon">
+              <i class="bi bi-geo-alt"></i>
+              <input type="text" name="destination" id="destination" class="form-control" placeholder="Ke mana?" required="">
+            </div>
+          </div>
+          <div class="col-lg col-md-6">
+            <label for="check-in">Tanggal Kedatangan</label>
+            <div class="input-icon">
+              <i class="bi bi-calendar-event"></i>
+              <input type="date" name="checkin" id="check-in" class="form-control" required="">
+            </div>
+          </div>
+          <div class="col-lg col-md-6">
+            <label for="check-out">Tanggal Keberangkatan</label>
+            <div class="input-icon">
+              <i class="bi bi-calendar-check"></i>
+              <input type="date" name="checkout" id="check-out" class="form-control" required="">
+            </div>
+          </div>
+          <div class="col-lg-auto col-md-3 col-6">
+            <label for="adults">Dewasa</label>
+            <input type="number" name="adults" id="adults" class="form-control" min="1" max="20" value="2" required="">
+          </div>
+          <div class="col-lg-auto col-md-3 col-6">
+            <label for="children">Anak-anak</label>
+            <input type="number" name="children" id="children" class="form-control" min="0" max="20" value="0">
+          </div>
+          <div class="col-lg-auto col-md-12">
+            <button type="submit" class="btn-search"><i class="bi bi-search me-2"></i>Cari Wisata</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script>
+function redirectToGoogleMaps() {
+  var destination = document.getElementById('destination').value.trim();
+  if (destination) {
+    var url = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(destination);
+    window.open(url, '_blank');
+  }
+  return false; // Mencegah form submit normal
+}
+</script>
+
+        <div class="row justify-content-center mt-4">
+          <div class="col-xl-10 col-lg-12">
+            <div class="stats-row" data-aos="fade-up" data-aos-delay="400">
+              <div class="stat-item">
+                <i class="bi bi-geo-alt-fill"></i>
+                <span><strong>120+</strong> Destinasi</span>
+              </div>
+              <div class="stat-item">
+                <i class="bi bi-people-fill"></i>
+                <span><strong>45K+</strong> Wisatawan</span>
+              </div>
+              <div class="stat-item">
+                <i class="bi bi-star-fill"></i>
+                <span><strong>4.9</strong> Penilaian</span>
+              </div>
+              <div class="stat-item">
+                <i class="bi bi-award-fill"></i>
+                <span><strong>15+</strong> Penghargaan</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Travel Hero Section -->
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="why-us section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- About Area -->
+        <div class="row g-5 align-items-center intro-area">
+
+          <!-- Image Column -->
+          <div class="col-lg-5" data-aos="fade-right" data-aos-delay="200">
+            <div class="image-block">
+              <img src="assets/img/Wisata di Telaga Sarangan.webp" alt="Jelajahi Jawa Timur" class="img-fluid">
+              <div class="experience-tag">
+                <i class="bi bi-trophy-fill"></i>
+                <div>
+                  <strong>15+ Years</strong>
+                  <span>Keunggulan Industri</span>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Image Column -->
+
+          <!-- Content Column -->
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="intro-content">
+              <span class="label-tag">About Us</span>
+              <h3>Menciptakan Petualangan Tak Terlupakan di Jawa Timur</h3>
+              <p>Kami adalah mitra perjalanan terpercaya yang mendedikasikan diri untuk menghadirkan pengalaman eksplorasi terbaik di Jawa Timur. Dari kemegahan pegunungan hingga keindahan pesisir pantai, kami memastikan setiap langkah perjalanan Anda penuh makna dan kenyamanan.</p>
+
+              <div class="highlight-points">
+                <div class="row g-3">
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>Spesialis wisata berpengalaman</span>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>Rencana perjalanan khusus</span>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>Bantuan wisatawan 24/7</span>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="point-item">
+                      <i class="bi bi-check2-square"></i>
+                      <span>Jaminan harga terbaik</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="review-strip">
+                <img src="assets/img/truly.webp" alt="Traveler" class="img-fluid">
+                <div class="review-info">
+                  <div class="stars">
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <i class="bi bi-star-fill"></i>
+                    <span>4.8/5</span>
+                  </div>
+                  <p>"Truly exceptional service!"</p>
+                </div>
+              </div>
+
+            </div>
+          </div><!-- End Content Column -->
+
+        </div><!-- End About Area -->
+
+        <!-- Differentiators -->
+        <div class="differentiators-area" data-aos="fade-up" data-aos-delay="200">
+          <div class="diff-header text-center">
+            <span class="label-tag-center">Mengapa Memilih Kami</span>
+            <h3>Keunggulan Kami</h3>
+            <p>Kami berkomitmen memberikan standar pelayanan tertinggi demi kepuasan liburan Anda.</p>
+          </div>
+
+          <div class="row g-4">
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-compass"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Eksplorasi Terpandu</h4>
+                  <p>Jelajahi destinasi tersembunyi dengan pemandu profesional yang berpengalaman.</p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-heart-fill"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Perhatian Personal</h4>
+                  <p>Setiap detail rencana perjalanan disusun khusus untuk memenuhi kebutuhan dan kenyamanan Anda.</p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="350">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-lightning-charge-fill"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Reservasi Mudah</h4>
+                  <p>Proses pemesanan yang cepat, transparan, dan bebas repot.</p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+            <div class="col-lg-6 col-md-6" data-aos="fade-up" data-aos-delay="400">
+              <div class="diff-card">
+                <div class="diff-icon">
+                  <i class="bi bi-globe-americas"></i>
+                </div>
+                <div class="diff-body">
+                  <h4>Destinasi Ikonik</h4>
+                  <p>Akses ke spot wisata terbaik di Jawa Timur yang wajib dikunjungi.</p>
+                </div>
+              </div>
+            </div><!-- End Differentiator Item -->
+
+          </div>
+        </div><!-- End Differentiators -->
+
+      </div>
+
+    </section><!-- /Why Us Section -->
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Destinasi Pilihan</h2>
+        <p>Jelajahi keindahan alam Jawa Timur yang memukau</p>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="card h-100">
+              <img src="assets/img/bromo.webp" class="card-img-top" alt="Gunung Bromo">
+              <div class="card-body">
+                <h5 class="card-title">Gunung Bromo</h5>
+                <p class="card-text">Saksikan matahari terbit yang spektakuler dan lanskap kawah vulkanik yang menakjubkan.</p>
+                <a href="detail_bromo.html" class="btn btn-primary">Lihat Detail</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="card h-100">
+              <img src="assets/img/kawah-ijen.webp" class="card-img-top" alt="Kawah Ijen">
+              <div class="card-body">
+                <h5 class="card-title">Kawah Ijen</h5>
+                <p class="card-text">Fenomena api biru yang langka dan danau kawah asam terbesar di dunia.</p>
+                <a href="detail_ijen.html" class="btn btn-primary">Lihat Detail</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="card h-100">
+              <img src="assets/img/baluran-2.webp" class="card-img-top" alt="Taman Nasional Baluran">
+              <div class="card-body">
+                <h5 class="card-title">Taman Nasional Baluran</h5>
+                <p class="card-text">Dijuluki "Afrika van Java" dengan sabana luas dan satwa liar eksotis.</p>
+                <a href="detail_baluran.html" class="btn btn-primary">Lihat Detail</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section><!-- /Destinations Section -->
+
+
+    <!-- Featured Destinations Section -->
+    <section id="featured-tours" class="featured-tours section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Wisata Pilihan</h2>
+        <p>Wisata Yang paling populer dipaket ini</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="assets/img/travel/bromo_tour.png" alt="" class="img-fluid" loading="lazy">
+                    <span class="tour-label">Paling Diminati</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">Rp 3.290.000</div>
+                    <h5>Ekspedisi Gunung Bromo</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 3 Hari</li>
+                      <li><i class="bi bi-pin-map"></i> Jawa Timur</li>
+                    </ul>
+                    <p>Saksikan keindahan matahari terbit dari Gunung Bromo yang megah. Pengalaman tak terlupakan di lautan pasir dan kawah aktif.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <span>4.7</span>
+                      </div>
+                      <a href="contact.html" class="book-link">pesan sekarang <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="assets/img/travel/klayar_beach.png" alt="" class="img-fluid" loading="lazy">
+                    <span class="tour-label hot">Promo Menarik</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">Rp 1.850.000</div>
+                    <h5>Pesona Pantai Klayar</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 2 Hari</li>
+                      <li><i class="bi bi-pin-map"></i> Pacitan</li>
+                    </ul>
+                    <p>Nikmati pasir putih dan formasi batuan unik dengan semburan air seruling samudera yang menakjubkan di Pantai Klayar.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <span>4.9</span>
+                      </div>
+                      <a href="contact.html" class="book-link">pesan sekarang <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="150">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="assets/img/travel/penataran_temple.png" alt="" class="img-fluid" loading="lazy">
+                    <span class="tour-label cultural">Budaya</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">Rp 2.640.000</div>
+                    <h5>Eksplorasi Candi Penataran</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 1 Hari</li>
+                      <li><i class="bi bi-pin-map"></i> Blitar</li>
+                    </ul>
+                    <p>Jelajahi kompleks candi Hindu terbesar di Jawa Timur, penuh dengan nilai sejarah dan ukiran batu yang sangat detail.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star"></i>
+                        <span>4.5</span>
+                      </div>
+                      <a href="contact.html" class="book-link">pesan sekarang <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="tour-card">
+              <div class="row g-0">
+                <div class="col-md-5">
+                  <div class="tour-img-wrap">
+                    <img src="assets/img/travel/baluran_savanna.png" alt="" class="img-fluid" loading="lazy">
+                    <span class="tour-label limited">Terbatas</span>
+                  </div>
+                </div>
+                <div class="col-md-7">
+                  <div class="tour-body">
+                    <div class="tour-price-tag">Rp 4.120.000</div>
+                    <h5>Petualangan Savana Baluran</h5>
+                    <ul class="tour-meta-list">
+                      <li><i class="bi bi-clock"></i> 2 Hari</li>
+                      <li><i class="bi bi-pin-map"></i> Situbondo</li>
+                    </ul>
+                    <p>Rasakan sensasi berada di Africa van Java, hamparan savana luas yang dipenuhi dengan satwa liar dan pemandangan gunung yang indah.</p>
+                    <div class="tour-bottom">
+                      <div class="tour-stars">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <span>4.8</span>
+                      </div>
+                      <a href="contact.html" class="book-link">pesan sekarang <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Tour Card -->
+
+        </div>
+
+        <div class="text-center mt-5" data-aos="zoom-in" data-aos-delay="300">
+          <a href="gallery.html" class="browse-all-btn"><i class="bi bi-compass me-2"></i>Pergi Ke Galeri</a>
+        </div>
+
+      </div>
+
+    </section><!-- /Wisata Pilihan Section -->
+
+    <!-- Faq Section -->
+<section id="faq" class="faq section py-5">
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+    <!-- Judul FAQ -->
+    <div class="row mb-5">
+      <div class="col-12 text-center">
+        <h2 class="fw-bold">FAQ</h2>
+        <p class="text-muted">Pertanyaan yang Sering Diajukan</p>
+      </div>
+    </div>
+
+    <!-- Container FAQ Rata Tengah -->
+    <div class="row justify-content-center">
+      <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- FAQ Item 01 -->
+        <div class="faq-item faq-active mb-3">
+          <div class="faq-header d-flex align-items-center">
+            <span class="faq-num">01</span>
+            <h3 class="ms-3">Bagaimana cara memesan paket wisata?</h3>
+          </div>
+          <div class="faq-content ps-5">
+            <p>Anda dapat memesan paket wisata melalui situs web kami dengan mengklik tombol "Pesan Sekarang" atau menghubungi kami melalui logo WhatsApp yang tersedia di pojok kiri bawah.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 02 -->
+        <div class="faq-item mb-3">
+          <div class="faq-header d-flex align-items-center">
+            <span class="faq-num">02</span>
+            <h3 class="ms-3">Apakah tersedia paket untuk rombongan perusahaan?</h3>
+          </div>
+          <div class="faq-content ps-5">
+            <p>Tentu saja. Kami menyediakan layanan khusus untuk kegiatan outbound dan corporate gathering dengan rencana perjalanan yang dapat disesuaikan dengan kebutuhan perusahaan Anda.</p>
+          </div>
+        </div>
+
+        <!-- FAQ Item 03 -->
+        <div class="faq-item mb-3">
+          <div class="faq-header d-flex align-items-center">
+            <span class="faq-num">03</span>
+            <h3 class="ms-3">Apa saja metode pembayaran yang tersedia?</h3>
+          </div>
+          <div class="faq-content ps-5">
+            <p>Kami menerima pembayaran melalui transfer bank (BCA, Mandiri, BNI) serta pembayaran digital melalui QRIS untuk kemudahan transaksi Anda.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+    <!-- Help Banner -->
+    <div class="row mt-5" data-aos="zoom-in" data-aos-delay="300">
+  <div class="col-12">
+    <!-- Wrapper tanpa background; background terbatas pada inner container -->
+    <div class="help-banner">
+      <div class="container">
+        <div class="help-banner-inner p-4 rounded shadow-sm" style="background-color: #0d9667;">
+          <div class="row align-items-center justify-content-center text-center">
+            <!-- Ikon Tanda Tanya -->
+            <div class="col-auto mb-2">
+              <i class="bi bi-question-circle-fill fs-2" style="color: #ffffff;"></i>
+            </div>
+
+            <!-- Teks Informasi -->
+            <div class="col-lg-8 col-md-10 text-white">
+              <h4 class="text-white">Masih memiliki pertanyaan yang belum terjawab?</h4>
+              <p class="mb-0">Jangan ragu untuk menghubungi kami melalui WhatsApp agar kami dapat membantu kebutuhan wisata Anda lebih lanjut.</p>
+            </div>
+
+            <!-- Tombol Hubungi Kami (tengah) -->
+            <div class="col-12 mt-3">
+              <a href="https://wa.me/6281234567890" target="_blank" class="btn rounded-pill px-4" style="background-color: #0a7a54; color: #ffffff; border: none;">Hubungi Kami</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+  </div>
+</section>
+
+    <!-- Ayo Mulai Section -->
+    <section id="call-to-action" class="call-to-action section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="cta-content">
+              <span class="tagline">Mulai Perjalanan Anda</span>
+              <h2>Wujudkan Petualangan Anda Hari Ini</h2>
+              <p>Benamkan diri Anda dalam lanskap luar biasa, budaya yang hidup, dan pengalaman pilihan yang dirancang untuk mengubah cara Anda melihat dunia. Setiap ekspedisi dirancang dengan penuh semangat dan ketelitian.</p>
+              <div class="cta-actions">
+                <a href="gallery.html" class="btn-explore">Temukan Perjalanan</a>
+                <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20ingin%20membuat%20jadwal%20outbound" target="_blank" class="btn-outline-cta">Hubungi Kami</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="cta-image">
+              <img src="assets/img/travel/bromo_tour.png" class="img-fluid" alt="">
+              <div class="image-accent-border"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row gy-4 mt-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-globe2"></i>
+              </div>
+              <div class="card-text">
+                <h4>75+ Destinasi</h4>
+                <p>Jelajahi lokasi menakjubkan di setiap sudut wilayah</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-shield-check"></i>
+              </div>
+              <div class="card-text">
+                <h4>Terverifikasi &amp; Terlindungi</h4>
+                <p>Bepergian dengan percaya diri bersama program perlindungan komprehensif kami</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-headset"></i>
+              </div>
+              <div class="card-text">
+                <h4>Selalu Tersedia</h4>
+                <p>Panduan dan bantuan ahli yang dapat diakses sepanjang waktu</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+
+          <div class="col-lg-6 col-md-6">
+            <div class="highlight-card">
+              <div class="card-icon">
+                <i class="bi bi-tag"></i>
+              </div>
+              <div class="card-text">
+                <h4>Harga Terbaik</h4>
+                <p>Pengalaman premium dengan harga luar biasa dengan keuntungan khusus anggota</p>
+              </div>
+            </div>
+          </div><!-- End Highlight Card -->
+        </div>
+
+        <div class="counter-strip" data-aos="zoom-in" data-aos-delay="400">
+          <div class="row">
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-people"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="18500" data-purecounter-duration="2"></span>
+                <span class="counter-text">Satisfied Explorers</span>
+              </div>
+            </div><!-- End Counter Block -->
+
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-geo-alt"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="142" data-purecounter-duration="2"></span>
+                <span class="counter-text">Nations Explored</span>
+              </div>
+            </div><!-- End Counter Block -->
+
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-star"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="97" data-purecounter-duration="2"></span>
+                <span class="counter-text">Approval Rating</span>
+              </div>
+            </div><!-- End Counter Block -->
+
+            <div class="col-lg-3 col-6">
+              <div class="counter-block">
+                <i class="bi bi-calendar-check"></i>
+                <span class="counter-number purecounter" data-purecounter-start="0" data-purecounter-end="15" data-purecounter-duration="2"></span>
+                <span class="counter-text">Years of Expertise</span>
+              </div>
+            </div><!-- End Counter Block -->
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Ayo Mulai Section -->
+
+  </main>
+
+<footer id="footer" class="footer">
+  <div class="container">
+    <div class="row gy-4">
+      
+      <!-- Kolom 1: Brand + Deskripsi + Sosial Media -->
+      <div class="col-lg-4 col-md-6 footer-brand">
+        <h2>Gemilang Katun Outbound</h2>
+        <p class="brand-desc">
+          Solusi terpercaya untuk kebutuhan wisata outbound Anda. Menyediakan layanan wisata terbaik di Jawa Timur secara aman, transparan, dan profesional.
+        </p>
+        <div class="social-icons">
+          <a href="#" title="Twitter/X"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="#" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        </div>
+      </div>
+
+      <!-- Kolom 2: Menu Utama -->
+      <div class="col-lg-2 col-md-6 footer-links">
+        <h4>Menu Utama</h4>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="about.html">Tentang Kami</a></li>
+          <li><a href="gallery.html">Galeri</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Kontak</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3: Layanan Kami -->
+      <div class="col-lg-3 col-md-6 footer-links">
+        <h4>Paket Destinasi</h4>
+        <ul>
+          <li><a href="detail_bromo.html">Gunung Bromo</a></li>
+          <li><a href="detail_ijen.html">Kawah Ijen</a></li>
+          <li><a href="detail_baluran.html">Taman Nasional Baluran</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 4: Hubungi Kami -->
+      <div class="col-lg-3 col-md-6 footer-contact">
+        <h4>Hubungi Kami</h4>
+        <p>Batu, Malang</p>
+        <p>Jawa Timur, Indonesia</p>
+        <p style="margin-top: 15px;">
+          <strong>Telepon:</strong> +62 812-3456-7890
+        </p>
+        <p>
+          <strong>Email:</strong> info@gemilangkatun.com
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="copyright-wrapper">
+    <div class="container">
+      <p>© <span>Copyright</span> <strong class="px-1">Gemilang Katun Outbound</strong> <span>All Rights Reserved</span></p>
+    </div>
+  </div>
+</footer>
+
+
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/6281234567890" target="_blank" style="position: fixed; bottom: 20px; left: 20px; background-color: #25d366; color: white; border-radius: 50%; padding: 15px; font-size: 30px; box-shadow: 2px 2px 5px rgba(0,0,0,0.3); z-index: 1000; display: flex; align-items: center; justify-content: center; width: 60px; height: 60px;">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+</body>
+
+</html>
+
+
